@@ -65,5 +65,3 @@ By the end of this session, students will be able to:
 * **AI Prompt Bank**:
     * *"Explain how the Node.js event loop handles a database query versus a simple math calculation."*
     * *"Provide an example of using the 'stream' module to read a very large file without crashing the server."*
-
-Would you like me to generate the **Student Lab Instructions** for the `fs` and `events` modules, or shall we move on to **Building with Express.js**?
